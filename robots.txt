@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://nisheshawale.github.io/sitemap.xml
